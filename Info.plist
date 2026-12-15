@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>HDMIVolume</string>
+    <key>CFBundleName</key><string>HDMI 音量</string>
+    <key>CFBundleDisplayName</key><string>HDMI 音量</string>
+    <key>CFBundleIdentifier</key><string>local.trj.HDMIVolume</string>
+    <key>CFBundleIconFile</key><string>Volume.icns</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+    <key>LSUIElement</key><true/>
+    <key>LSMinimumSystemVersion</key><string>14.2</string>
+    <key>LSMultipleInstancesProhibited</key><true/>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>用于在本机实时调整发往 HDMI 显示器的音量。声音仅在内存中处理，不保存或上传。</string>
+</dict>
+</plist>
